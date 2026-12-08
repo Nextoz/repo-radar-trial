@@ -1,8 +1,6 @@
 # Interests
 
-- DevOps
-- developer tools
-- Kubernetes
-- CI/CD
-- .NET
-- AI agents
+- Rust
+- databases
+- observability
+- WebAssembly
